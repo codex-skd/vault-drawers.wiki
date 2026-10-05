@@ -1,0 +1,1 @@
+Vault Drawers is a NeoForge 26.2 port of Storage Drawers by Texelsaur, MIT licensed. All original assets, code logic and design belong to Texelsaur. Not affiliated with or endorsed by the original author.
