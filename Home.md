@@ -65,3 +65,7 @@ None is required. See [Configuration](Configuration) for the toggles.
 - [Configuration](Configuration) — every option.
 - [Credits and License](Credits-and-License) — **read this one**: this is a port, and that has
   obligations.
+
+---
+
+Vault Drawers is a NeoForge 26.2 port of Storage Drawers by Texelsaur, MIT licensed. All original assets, code logic and design belong to Texelsaur. Not affiliated with or endorsed by the original author.
